@@ -12,123 +12,272 @@
 
 ---
 
-HyperION is a cross-platform digital audio workstation for producers who want the whole idea in one place. It covers:
-- audio and MIDI recording, and an editable arrangement;
-- Piano Roll and Step Sequencer;
-- vocal tuning and a modelled guitar amp;
-- mixing and mastering;
-- offline AI tools;
-- video and artwork editing that stays in sync with the song.
+**Make the whole song in one place.** HyperION DAW is a full music studio for Windows, macOS and Linux. Sketch a beat, write the chords, record a voice and tune it, plug in a guitar, mix and master. Then make the cover and the music video in the same project.
 
-## New in 1.2.0
+It is free to start: the Free edition saves and exports without limits and never expires.
 
-1.2.0 is a big creative update.
-- **Ideas in seconds:** a chord track, Hum to MIDI, Beatbox to Drums and 108 Pattern Starters in 13 genres.
-- **Editing:** piano roll spray, stretch, ghost notes, triplets and an MPE lane, Scale Lock, Feel Quantize and expression maps.
-- **Lyrics:** the notepad and Automatic Lyrics stay in sync, with SRT, LRC, VTT and TXT export.
-- **Mix and master:** Dynamic EQ with M/S, Vocal Doubler and Vocal Strip, a MIX knob on third-party inserts, and One-Click Mastering in the master slot.
+<p align="center"><img src=".github/assets/2.0.0/arrangement.webp" width="880" alt="HyperION arrangement view: tracks playing on the timeline"></p>
 
-It also adds:
-- three new stock plug-ins: **Chord Resonator**, **Groove Shaper** and **HyperArp**;
-- **game-audio export** with loop points, engine metadata and stems, plus dynamic music layers;
-- **Clip Stage** for live clip launching;
-- **MCP Studio**, so an AI assistant on your own computer can work in your project;
-- unlimited saving and export in every edition, including Free.
+<p align="center"><sub>Everything that moves on this page was captured in the real app.</sub></p>
 
-![HyperION arrangement](.github/assets/1.1.6.0/arrangement.webp)
+**Jump to:** [Write](#write-beats-melodies-and-chords) · [Generators](#start-from-an-idea-not-an-empty-page) · [Vocals and guitar](#record-tune-and-play) · [Mix and master](#mix-and-master) · [Stems and repair](#take-audio-apart-and-repair-it) · [Cover and video](#make-the-cover-and-the-video) · [Plug-ins](#bring-your-plug-ins-or-build-your-own) · [Download](#get-hyperion) · [Editions](#editions)
 
-<p align="center"><sub>Real screenshot of HyperION. <a href="https://github.com/HyperionDAW/HyperION/releases/latest">Read the full release notes</a>.</sub></p>
+Where a tool needs an upgrade, the edition is in brackets. Ultimate has everything Standard has.
 
-## What you can do
+## Write beats, melodies and chords
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🎹 Compose</h3>
-      Pattern- and arrangement-based production with Piano Roll, Step Sequencer and Pattern Mixer. Expression Paint, note glides, Feel Quantize, Scale Lock, strum and arpeggiate, a chord track and 108 Pattern Starters. Hum to MIDI and Beatbox to Drums turn your voice into parts. Song Starter, Piano Roll, Step, Chain, Harmony and Backing Track generators sketch full parts you can edit note by note.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎙️ Record &amp; arrange</h3>
-      Multitrack audio and MIDI recording, the Clip Inspector, clean pitch-locked time stretch, clip fades, track pitch lanes, folders and an arrangement built for fast editing. Drag a song in and start working.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎸 Vocals &amp; guitar</h3>
-      HyperTune with Smart Correct, AutoTone with AUTO KEY, HyperShine, Vocal Leveler, Breath Control, Vocal Harmonizer, Vocal Plate and VoiceForge. HyperAmp has five amps, four pedals, cabinets with movable microphones and 45 presets.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🎚️ Mix &amp; master</h3>
-      Mixer with sends, buses, delay compensation and Control Room, VST® 3 scanning, plug-in editors and crash isolation. MasterLab adds EQ, glue, exciter, imager, true-peak limiting and LUFS-targeted mastering. Free includes Basic Mastering; Standard and Ultimate add One-Click Mastering.
-    </td>
-    <td valign="top">
-      <h3>🧠 Offline AI tools</h3>
-      Stem Separation, Track to MIDI and Automatic Lyrics run on your own computer. Ultimate adds HyperSpectral repair and Smart Match.
-    </td>
-    <td valign="top">
-      <h3>🎬 Video &amp; artwork</h3>
-      Standard and Ultimate bring a Video Editor and a Photo Editor into the project: cut a music video or design the cover without leaving the DAW.
-    </td>
-  </tr>
-</table>
+<p align="center"><img src=".github/assets/2.0.0/piano-roll.webp" width="880" alt="Piano roll: notes being drawn and edited in key"></p>
+
+- **Piano roll** with Scale Lock, Feel Quantize, ghost notes, glides, chord stamps and a score view. Draw MPE curves for pitch, pressure and timbre inside a note, or give a note a probability.
+- **20 instruments:** sampler, wavetable, FM, additive and virtual analog synths, physical modelling, 808 bass, organ, strings, a choir and more. 14 recorded core instruments, from grand piano to drum kits, are installed with the app.
+- **Chord track, Hyperion Harmony and Audio to Chords:** write a progression, or let HyperION read one from a recording.
+
+<p align="center"><img src=".github/assets/2.0.0/step-seq.webp" width="880" alt="Step sequencer: a drum pattern being built"></p>
+
+- **Step sequencer** with 8 to 128 steps, a probability per step, Euclid patterns and step repeats.
+- **108 Pattern Starters** in 13 genres for the days when the first bar will not come.
+
+## Start from an idea, not an empty page
+
+<p align="center"><img src=".github/assets/2.0.0/song-starter.webp" width="880" alt="Song Starter: choosing a genre and getting a full sketch"></p>
+
+- **Song Starter** writes a complete sketch in one of 50 genres. Drums, bass, chords and melody land on their own tracks, and every note is yours to change.
+- **Loop Starter** gives you a beat, a bass, a melody or a riser with one click. Backing tracks, basslines, drums and effect chains have generators of their own.
+- **Hum to MIDI, Beatbox to Drums and AI Band** (Ultimate) turn what is in your head into parts you can edit.
+
+## Record, tune and play
+
+<p align="center"><img src=".github/assets/2.0.0/vocals.webp" width="880" alt="HyperTune: a vocal shown as notes and pulled into tune"></p>
+
+- **HyperTune** shows a vocal as notes. Drag them by hand, or let Smart Correct tune the take with a Natural, Tight or Hard feel.
+- **HyperAutoTone** corrects pitch while you sing. HyperShine, Vocal Leveler, Breath Control, Vocal Harmonizer, Vocal Plate and VoiceForge take it from there.
+- **Retrospective recording:** you played something good without pressing record? It is still there.
+- **Take lanes and comping, Lyric Notepad and Auto Lyrics** (Standard) for the full vocal session.
+
+<p align="center"><img src=".github/assets/2.0.0/hyperamp.webp" width="880" alt="HyperAmp: turning the knobs of a modelled guitar amp"></p>
+
+- **HyperAmp** has five amps, five cabinets, two microphones you can move, four drive pedals and 51 presets. It loads your own impulse responses too.
+
+## Mix and master
+
+<p align="center"><img src=".github/assets/2.0.0/mixer.webp" width="880" alt="Mixer: channel strips, sends and moving meters"></p>
+
+- **Mixer and Advanced Mixer** in every edition: sends, buses, sidechain, trim automation and a volume gate on each channel. **Routing Nodes** shows the same routing as a map you can drag.
+- **90 effects and tools**, from EQ, compression and reverb to de-noise, metering and creative effects.
+- **Modulators** (LFO, envelope, follower, step, random) on faders and plug-in knobs, plus 8 macros.
+
+<p align="center"><img src=".github/assets/2.0.0/eq.webp" width="880" alt="HyperEQ: dragging the bands of an equalizer curve"></p>
+
+<p align="center"><img src=".github/assets/2.0.0/master.webp" width="880" alt="Master view: loudness and spectrum of the whole song"></p>
+
+- **HyperMasterLab** puts the mastering chain in one window, with a true-peak limiter and LUFS metering.
+- **Basic Mastering** is free, with 6 styles. **One-Click Mastering** (Standard) listens to the mix and sets up the master bus, with a reference track if you like.
+- **Mix Assistant and Full Mix** (Ultimate) suggest level, EQ and compressor changes or a whole effect chain. You decide what stays.
+
+## Take audio apart and repair it
+
+- **Stem separation** in every edition: vocals, drums, bass and the rest on their own tracks, with guitar and piano as extra stems. It runs on your own computer and uses no credits.
+- **Track to MIDI** in every edition: a melody, a bass line or a drum loop becomes notes.
+
+<p align="center"><img src=".github/assets/2.0.0/spectral.webp" width="880" alt="HyperSpectral: selecting and removing a sound in the spectrogram"></p>
+
+- **HyperSpectral** (Ultimate) shows sound as a picture. Lasso a cough, brush out a ringing note, or run one of about 40 modules for noise, hum, clicks, clipping, plosives, wind and reverb.
+
+<p align="center"><img src=".github/assets/2.0.0/smart-match.webp" width="880" alt="Smart Match: fitting one clip to another"></p>
+
+- **Smart Match** (Ultimate) fits one clip to another by tempo and groove, key and tuning, loudness or arrangement. Your original file stays as it is.
+
+## Make the cover and the video
+
+<p align="center"><img src=".github/assets/2.0.0/video-photo.webp" width="880" alt="Video Editor and Photo Editor inside HyperION"></p>
+
+- **Photo Editor** (Standard): layers, 27 blend modes, 28 brushes, retouch tools and cover templates.
+- **Video Editor** (Standard): transitions, keyframes, masks, chroma key, titles and lyrics, exported as MP4.
+- **Visualizer videos and vertical social clips** in every edition. Free adds a watermark.
+- **Synced lyric videos** (Ultimate): every word lights up when it is sung.
+
+## Bring your plug-ins, or build your own
+
+- **VST® 3 and CLAP** on your tracks in every edition, **Audio Units** on macOS and **LV2** on Linux. A plug-in that crashed runs in its own sandbox from then on.
+- **Plug-in Builder:** connect nodes on a canvas, design the panel and play your own effect or instrument. Everyone can play Builder plug-ins, making them needs Standard, and exporting them as VST3 needs Ultimate.
 
 <p align="center"><img src=".github/assets/vst-compatible.png" width="96" alt="VST Compatible">&nbsp;&nbsp;<img src=".github/assets/asio-compatible.png" width="96" alt="ASIO Compatible"></p>
 
-Windows, macOS and Linux, 31 interface languages and themes. The Free edition includes the full workflow with unlimited saving and export.
+## Play live, score a game, feel at home
 
-## See it in action
+<p align="center"><img src=".github/assets/2.0.0/themes.webp" width="880" alt="HyperION changing from one colour theme to the next"></p>
 
-![HyperION arrangement workspace](.github/assets/1.1.6.0/arrangement.webp)
+- **Looper** in every edition, **Clip Stage** and **Live Performance Mode** in Standard.
+- **Game Audio Export** (Standard): loop points and metadata for Unity, Godot and GameMaker.
+- **31 interface languages and 214 themes.** Make your own theme and share it.
+- **A help assistant** that finds the steps in the manual when you type a question.
 
-<p align="center"><sub>The arrangement: tracks, clips, Production Deck, mixer strips and Control Room in one window.</sub></p>
-
-<table>
-  <tr>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/piano-roll.webp" alt="HyperION Piano Roll"><br><strong>Piano Roll</strong><br><sub>Expression Paint, glides and scale-aware editing.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/step-sequencer.webp" alt="HyperION Step Sequencer"><br><strong>Step Sequencer</strong><br><sub>Drums and patterns with 17 pad styles.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/mixer.webp" alt="HyperION Mixer"><br><strong>Mixer</strong><br><sub>Inserts, sends, buses and Control Room.</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/hypertune.webp" alt="HyperION HyperTune Smart Correct"><br><strong>HyperTune Smart Correct</strong><br><sub>Tune a whole vocal in one pass.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/autotone.webp" alt="HyperION AutoTone"><br><strong>AutoTone</strong><br><sub>Real-time pitch correction with AUTO KEY.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/clip-inspector.webp" alt="HyperION Clip Inspector"><br><strong>Clip Inspector</strong><br><sub>Colour, fades, normalize and stretch per clip.</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/masterlab.webp" alt="HyperION MasterLab"><br><strong>MasterLab</strong><br><sub>EQ, dynamics, exciter, imager and true-peak limiter.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/song-starter.webp" alt="HyperION Song Starter"><br><strong>Song Starter</strong><br><sub>A full, editable song with a new idea on every press.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/piano-roll-generator.webp" alt="HyperION Piano Roll Generator"><br><strong>Piano Roll Generator</strong><br><sub>Melodies, chords and basslines in your scale.</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/chain-generator.webp" alt="HyperION Chain Generator"><br><strong>Chain Generator</strong><br><sub>Build effect chains for a sound in one step.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/stem-separation.webp" alt="HyperION Stem Separation"><br><strong>Stem Separation</strong><br><sub>Split a song into 4 or 6 stems.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/track-to-midi.webp" alt="HyperION Track to MIDI"><br><strong>Track to MIDI</strong><br><sub>Turn drums and parts into editable MIDI.</sub></td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/hyperamp.webp" alt="HyperION HyperAmp"><br><strong>HyperAmp</strong><br><sub>Five amps, four pedals, cabinets and 45 presets.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/smart-match.webp" alt="HyperION Smart Match · Ultimate"><br><strong>Smart Match · Ultimate</strong><br><sub>Fit any clip to a reference by tempo, groove and key.</sub></td>
-    <td width="33%" valign="top"><img src=".github/assets/1.1.6.0/video-editor.webp" alt="HyperION Video Editor · Standard and Ultimate"><br><strong>Video Editor</strong><br><sub>Cut, transition and export video with your mix.</sub></td>
-  </tr>
-</table>
-
-More views are in the [screenshot gallery](https://www.hyperiondaw.com/screenshots). Hear [Song Starter and Native VST examples](https://www.hyperiondaw.com/generator-demos) in your browser.
+More views are in the [screenshot gallery](https://www.hyperiondaw.com/screenshots). Hear [examples made with HyperION](https://www.hyperiondaw.com/generator-demos) in your browser.
 
 ## Get HyperION
 
 | Where | Platforms | Notes |
 | --- | --- | --- |
-| [hyperiondaw.com](https://www.hyperiondaw.com/download) | Windows x64 / ARM64 · macOS Universal (Intel and Apple silicon) · Linux x86_64 / ARM64 (AppImage, .deb) | Direct packages with SHA-256 checksums and in-app updates |
-| [Steam](https://store.steampowered.com/app/5024590/) | Windows · macOS · Linux / SteamOS | Free to start, upgrades and credits through Steam |
-| [Microsoft Store](https://apps.microsoft.com/detail/9MX3249PJ1VM) | Windows | Store-managed installation and updates |
+| [hyperiondaw.com](https://www.hyperiondaw.com/download) | Windows x64 / ARM64 · macOS Universal (Intel and Apple silicon) · Linux x86_64 / ARM64 (AppImage, .deb) | Direct packages with SHA-256 checksums and in-app update notices |
+| [Steam](https://store.steampowered.com/app/5024590/) | Windows · macOS · Linux / SteamOS | Free to start, updates through Steam |
+| [Microsoft Store](https://apps.microsoft.com/detail/9MX3249PJ1VM) | Windows | Installation and updates through the Store |
 
 ### Editions
 
-| Edition | What you get | Price |
-| --- | --- | --- |
-| [Free](https://www.hyperiondaw.com/editions/demo) | The full DAW with unlimited saving and export, 50 generator and AI credits, Basic Mastering | Free |
-| [Standard](https://www.hyperiondaw.com/editions/standard) | 250 credits, One-Click Mastering, Photo Editor and Video Editor | $20 one-time |
-| [Ultimate](https://www.hyperiondaw.com/editions/ultimate) | Everything in Standard, plus unlimited generators and AI, HyperSpectral and Smart Match | $30 one-time |
+| Edition | What you get |
+| --- | --- |
+| [Free](https://www.hyperiondaw.com/editions/demo) | The full DAW with unlimited saving and export, 50 generator credits, stem separation, Track to MIDI, HyperTune and Basic Mastering |
+| [Standard](https://www.hyperiondaw.com/editions/standard) | 250 credits, One-Click Mastering, Photo Editor, Video Editor, lyrics tools, take comping, Clip Stage, Release Pack and Plug-in Builder |
+| [Ultimate](https://www.hyperiondaw.com/editions/ultimate) | Everything in Standard, plus unlimited generators, HyperSpectral, Smart Match, Mix Assistant, Full Mix, Hum to MIDI, Stem Remix Studio and synced lyric videos |
 
-Lifetime licence, no subscription. Limits and features can change between releases; the [live comparison](https://www.hyperiondaw.com/editions) is always current.
+Lifetime licence, no subscription. The [live comparison](https://www.hyperiondaw.com/editions) has every row and the current price.
+
+<p align="center"><img src=".github/assets/2.0.0/editions-table-en.png" width="880" alt="Free, Standard and Ultimate side by side"></p>
+
+<details>
+<summary>The full comparison as text</summary>
+
+#### Making music
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Arrangement with audio, MIDI and pattern tracks, automation lanes | ✓ | ✓ | ✓ |
+| Piano Roll with Scale Lock, chord tools and MPE note curves | ✓ | ✓ | ✓ |
+| Step sequencer with 108 Pattern Starters in 13 genres | ✓ | ✓ | ✓ |
+| Built-in instruments | 18 | 20 | 20 |
+| Built-in effects and tools | 89 | 89 | 90 |
+| Drum Synth and Chip Tracker | - | ✓ | ✓ |
+| Instrument presets | Basic set | Full set | Full set |
+| Mod matrix in the synths | - | ✓ | ✓ |
+| Chip Synth hardware limits mode | - | ✓ | ✓ |
+| Audio to Chords: read the chords of a clip or the mix | ✓ | ✓ | ✓ |
+| Humanize notes | ✓ | ✓ | ✓ |
+| Advanced Humanize: 7 instruments, 4 styles, preview | - | ✓ | ✓ |
+| Chord Pads | - | ✓ | ✓ |
+| Note Shape view | - | ✓ | ✓ |
+| Take lanes and comping | - | ✓ | ✓ |
+| Auto Arrange | - | ✓ | ✓ |
+| Score view with MusicXML import and export | ✓ | ✓ | ✓ |
+| Print the score or save it as PDF | - | ✓ | ✓ |
+| PDF to MIDI | - | ✓ | ✓ |
+| Find Similar Sounds | - | ✓ | ✓ |
+| Energy Curve | - | - | ✓ |
+| Mic to MIDI, voice keyboard and transport mic key | - | - | ✓ |
+
+#### Generators and credits
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Generator credits, shared by all generators | 50 | 250 | Unlimited |
+| Song Starter: 50 genres, 44 presets | ✓ | ✓ | ✓ |
+| Create Backing Track, Piano Roll, Step and Chain generators | ✓ | ✓ | ✓ |
+| Loop Starter: beat, bass, melody, song or riser at one click | ✓ | ✓ | ✓ |
+| Sound Effect Generator | - | ✓ | ✓ |
+| Loop to Song | - | ✓ | ✓ |
+| Hum to MIDI and Beatbox to Drums | - | - | ✓ |
+| AI Band, Hum to Song and Genre Morph | - | - | ✓ |
+| Sample Flip to Song | - | - | ✓ |
+| Reference Structure | - | - | ✓ |
+| Track dice and single-lane dice in the Step Generator | - | - | ✓ |
+
+#### Vocals
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| HyperTune note editor with Smart Correct | ✓ | ✓ | ✓ |
+| HyperTune automatic scale and detune correction | - | ✓ | ✓ |
+| HyperAutoTone and the vocal plug-ins | ✓ | ✓ | ✓ |
+| Lyric Notepad | - | ✓ | ✓ |
+| Auto Lyrics for a clip or the whole song | - | ✓ | ✓ |
+
+#### Mixing
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Mixer and Advanced Mixer: sends, buses, sidechain | ✓ | ✓ | ✓ |
+| Modulators on faders and plug-in knobs, 8 macros | ✓ | ✓ | ✓ |
+| Mix Snapshots | - | ✓ | ✓ |
+| Translation Check: phone, laptop, earbuds, car, club, mono | - | ✓ | ✓ |
+| Mix Assistant | - | - | ✓ |
+| Full Mix: a reasoned effect chain for one track | - | - | ✓ |
+| Auto Mix plug-in | - | - | ✓ |
+
+#### Mastering
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| HyperMasterLab chain and loudness meters (LUFS, true peak) | ✓ | ✓ | ✓ |
+| Loudness target on export | ✓ | ✓ | ✓ |
+| Basic Mastering, 6 styles | ✓ | ✓ | ✓ |
+| One-Click Mastering on the master bus, with a reference track | - | ✓ | ✓ |
+
+#### Stems and audio tools
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Stem separation of a clip, no credits used | ✓ | ✓ | ✓ |
+| Track to MIDI | ✓ | ✓ | ✓ |
+| Copy as MIDI from the clip menu, normal and MPE | - | ✓ | ✓ |
+| Drum Replace | - | ✓ | ✓ |
+| Sample Flip window: chop a loop onto pads | - | ✓ | ✓ |
+| Audio to Score | - | - | ✓ |
+| Stem Remix Studio | - | - | ✓ |
+| Smart Match | - | - | ✓ |
+| HyperSpectral repair editor | - | - | ✓ |
+
+#### Video and art
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Live Visualizer on screen | ✓ | ✓ | ✓ |
+| Visualizer video and Social Clip export | With watermark | No watermark | No watermark |
+| Photo Editor and visual layers | - | ✓ | ✓ |
+| Video Editor and video tracks | - | ✓ | ✓ |
+| Synced lyric videos (karaoke) | - | - | ✓ |
+
+#### Live and control
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Looper | ✓ | ✓ | ✓ |
+| Clip Stage live session | - | ✓ | ✓ |
+| Live Performance Mode | - | ✓ | ✓ |
+| Web Remote: control playback from your phone | - | ✓ | ✓ |
+| AI agents over MCP, with your permission | Read and playback | Can edit | Can edit |
+
+#### Saving and export
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Unlimited saving and audio export | ✓ | ✓ | ✓ |
+| WAV, FLAC, AIFF, MP3, OGG and Opus files | ✓ | ✓ | ✓ |
+| One file per track, MIDI export, DAWproject | ✓ | ✓ | ✓ |
+| Save Version and Project History | - | ✓ | ✓ |
+| Release Pack | - | ✓ | ✓ |
+| Game Audio Export for Unity, Godot and GameMaker | - | ✓ | ✓ |
+
+#### Third-party plug-ins and Plug-in Builder
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| Your own plug-ins on tracks and channels | ✓ | ✓ | ✓ |
+| Your own plug-ins inside NodeRack Studio | Steam version only | ✓ | ✓ |
+| Plug-in Builder: play plug-ins made with it | ✓ | ✓ | ✓ |
+| Plug-in Builder: make and edit your own | - | ✓ | ✓ |
+| Plug-in Builder: export as VST3 | - | - | ✓ |
+
+#### The app itself
+
+| Feature | Free | Standard | Ultimate |
+|---|:-:|:-:|:-:|
+| 31 interface languages, 214 themes | ✓ | ✓ | ✓ |
+| Export and import your own themes | ✓ | ✓ | ✓ |
+
+</details>
+
+## New in 2.0
+
+A new audio engine and interface written in Rust, 32 more plug-ins, Plug-in Builder and retrospective recording. Your 1.x licence and projects come along. [Read the release notes](https://github.com/HyperionDAW/HyperION/releases/latest).
 
 ## Release history
 
